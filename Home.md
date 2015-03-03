@@ -1,3 +1,6 @@
 Welcome to the Orbitalmechanics wiki!
 
-Roadmap: (Add a Roadmap)
+Any info about what we have left to do is on the roadmap
+Document the features we have here
+
+Roadmap: (Add Roadmap link)
